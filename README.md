@@ -1,123 +1,88 @@
 <div align="center">
+  <img src="./assets/profile-desk.gif" width="100%" alt="Photorealistic workstation with a developer seen from behind, two monitors showing code and business workflows, and a MacBook on a raised stand at the far right">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,100:0052D4&height=250&section=header&text=Mohit%20Lalwani&fontSize=60&fontAlignY=35&desc=Enterprise%20Architect%20%7C%20Systems%20Engineer&descAlignY=55&descSize=20&fontColor=ffffff" width="100%" alt="Header" />
+  <h1>Mohit Lalwani</h1>
 
-<br>
+  <p><strong>Full Stack Web Developer at Masys Tech Solutions</strong> · Mumbai, India</p>
+  <p>I build SaaS, ERP, and e-commerce applications, from database design and API integrations to customer portals, admin dashboards, and deployment.</p>
 
-<h3 align="center"><em>"Architecting high-throughput enterprise systems, dynamic logistics engines, and real-time automation."</em></h3>
+  <p>
+    <a href="https://www.linkedin.com/in/mohit-lalwani-6a588b28b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:lalwanimohit858@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Mohit"></a>
+    <a href="https://github.com/mohit131415?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Public repositories"></a>
+  </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohit-lalwani-6a588b28b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:lalwanimohit858@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/917888261079"><img src="https://img.shields.io/badge/WhatsApp_Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-</p>
-
+  <p><strong>20+ systems delivered</strong> · <strong>5+ e-commerce projects built</strong> · <strong>3 engineers led on an ERP used by 30+ people daily</strong></p>
+  <p><a href="#selected-projects">Selected projects</a> · <a href="#project-index">Project index</a> · <a href="#technical-skills">Technical skills</a></p>
 </div>
 
-<br>
+## Experience
 
-<div align="center">
-  <table width="100%" border="0" style="border-collapse: collapse; border: none;">
-    <tr>
-      <td style="border: 1px solid #333; border-radius: 10px; background-color: #0d1117; padding: 16px;">
-        <table width="100%">
-          <tr>
-            <td align="left">🔴 🟡 🟢</td>
-            <td align="right"><span style="font-family: monospace; color: #c9d1d9;">mohit@macbook</span></td>
-          </tr>
-        </table>
-        <hr style="border-color: #333;">
-        <pre style="background: transparent; border: none; font-family: monospace; color: #c9d1d9; text-align: left; white-space: pre-wrap;"><span style="color: #79c0ff;">mohit@macbook</span>:<span style="color: #a5d6ff;">~</span>$ whoami
-Mohit Lalwani
+**Masys Tech Solutions · Full Stack Web Developer** · Aug 2026–Present<br>
+Delivered 6+ web applications across education, catering, financial services, and business operations with Next.js, Express, Prisma, and MySQL. Built customer portals and admin dashboards with role-based permissions, including attendance, leave, and enquiry workflows, plus admissions, batch management, and fee collection.
 
-<span style="color: #79c0ff;">mohit@macbook</span>:<span style="color: #a5d6ff;">~</span>$ cat mission_statement.txt
-"I architect high-throughput enterprise systems and scalable workflows.
-My mission is to engineer cost-effective, optimized software solutions
-that radically simplify human effort and reduce operational overhead."
+**NN Solutions · Full Stack Developer (project-based)** · Apr 2025–Jul 2026<br>
+Delivered 14+ production applications across e-commerce and accounting. Built a PHP MVC framework reused in 5+ client projects and handled integrations and deployment.
 
-<span style="color: #79c0ff;">mohit@macbook</span>:<span style="color: #a5d6ff;">~</span>$ ls ./tech_stack/
-<b>Frontend</b>   Vanilla JS, React, Next.js, Tailwind, Zustand, GSAP
-<b>Backend</b>    Node.js, NestJS, PHP, Python, C#, ASP.NET Core
-<b>Database</b>   PostgreSQL, MongoDB, Supabase, Redis, SQLite
-<b>Dev_Tools</b>  Cursor, VS Code, Docker, Postman, Termius
+**NN Solutions · Software Developer Trainee** · Nov 2024–Mar 2025<br>
+Contributed to accounting modules, storefronts, and REST APIs using PHP, React, and MySQL.
 
-<span style="color: #79c0ff;">mohit@macbook</span>:<span style="color: #a5d6ff;">~</span>$ █</pre>
-      </td>
-    </tr>
-  </table>
-</div>
----
+## Selected projects
 
-### 💻 Core Tech Stack & Private Repositories
-*My primary engineering ecosystem spanning both open-source contributions and private enterprise architecture:*
+### Steel project correspondence workspace
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript_&_JavaScript-90%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PHP_8.2-85%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/React_&_Next.js-80%25-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Python-75%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23_&_.NET-60%25-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Cursor_IDE-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor IDE" />
-  <img src="https://img.shields.io/badge/Antigravity_IDE-FF6F00?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Antigravity IDE" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-</p>
+I built a client and project workspace for a steel-industry team. It turns email correspondence and attachments into a project record that staff can review and find later.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,php,cs,java,react,nextjs,nestjs,nodejs,postgres,mysql,mongodb,redis,docker,git,github&perline=9&theme=dark" alt="Skill Tree" />
-  </a>
-</p>
+1. **Set up client records.** Staff add client contacts, projects, and tags used to match incoming mail.
+2. **Sync and match correspondence.** An IMAP worker imports messages, groups replies into conversations, and suggests a client or project based on known contacts and project details.
+3. **Review the suggested filing.** Staff confirm or change the project and binder folder, or skip the conversation.
+4. **Archive the record.** Approved messages become PDF memos filed with their attachments in the project binder. Activity logs capture review actions, and live updates show filing progress.
 
----
+**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker
 
-### 🚀 Production Architectures
+### Construction ERP
 
-<table width="100%">
-<tr>
-<td valign="top" style="padding: 16px; border: 1px solid #30363d; border-radius: 10px; background-color: #0d1117;">
-<h3>🍬 Ramesh Sweets</h3>
-<p><b>Hyperlocal E-Commerce · Dynamic Logistics</b></p>
-<p>An enterprise-grade, real-time checkout ecosystem integrated with live on-demand logistics (Uber, Borzo). Architected for extreme fault tolerance so peak festival traffic is absorbed with zero downtime.</p>
-<table width="100%">
-<tr><td width="130"><b>Frontend</b></td><td>React 19, Tailwind CSS v4, Zustand</td></tr>
-<tr><td><b>Backend</b></td><td>PHP 8.2 microservices, Redis</td></tr>
-<tr><td><b>Integrations</b></td><td>Uber Courier, Borzo, Rapido, Cashfree</td></tr>
-</table>
-<br>
-<a href="http://rameshsweets.co.in/"><img src="https://img.shields.io/badge/Live-rameshsweets.co.in-00B0FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site" /></a>
-</td>
-</tr>
-<tr><td height="14"></td></tr>
-<tr>
-<td valign="top" style="padding: 16px; border: 1px solid #30363d; border-radius: 10px; background-color: #0d1117;">
-<h3>💬 Bulk WhatsApp Engine</h3>
-<p><b>High-Throughput Notification Dispatcher</b></p>
-<p>A scalable automation engine for transactional alerts and customer engagement, built to stay inside provider rate limits with headless browser orchestration and DOM control.</p>
-<table width="100%">
-<tr><td width="130"><b>Core Engine</b></td><td>Node.js, Express, Puppeteer</td></tr>
-<tr><td><b>Features</b></td><td>Configurable delays, custom parsers</td></tr>
-<tr><td><b>Dashboard</b></td><td>Live audit of delivery confirmations</td></tr>
-</table>
-<br>
-<img src="https://img.shields.io/badge/Status-Operational-4CAF50?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Operational" />
-</td>
-</tr>
-</table>
+Led a three-engineer team building an ERP used by 30+ people daily. Implemented stock reconciliation, transaction locking for material dispatch, and role-based reporting. **React · PHP · MySQL**
 
----
+### Learning management platform
 
-### 📊 GitHub Diagnostics
+Built the course storefront, learner app, and admin console. Checkout creates the order and enrolls the learner in one database transaction. Teachers manage curriculum and assessments and run live classes through LiveKit. **Next.js · Express · Prisma · MySQL · LiveKit**
 
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics and Trophies" width="100%" />
+### Multi-tenant catering platform
+
+Built customer and kitchen-admin portals that follow an order from quotation through dispatch and payment. Each kitchen manages its own catalog, expenses, staff permissions, and activity history. **Next.js · Express · Prisma · MySQL**
+
+## Project index
+
+[View the project wall at full size](./assets/profile-project-wall.jpg)
+
+| Domain | Projects |
+| --- | --- |
+| **SaaS and business operations** | [Steel correspondence workspace](#steel-project-correspondence-workspace) · Email review and project filing. [Catering platform](#multi-tenant-catering-platform) · Quotations and kitchen operations. **Financial CRM** · Leads, client families, investments, insurance, and reporting. **Messaging SaaS** · Concurrent messaging instances, scheduling, and automated deployment. |
+| **ERP, accounting, and booking** | [Construction ERP](#construction-erp) · Stock reconciliation, material dispatch, and reporting. **Accounting platform** · Business accounting workflows. **Studio booking system** · Equipment reservations. |
+| **Education** | [Learning management platform](#learning-management-platform) · Course checkout, assessments, and live classes. **Academy portal** · Attendance, leave, and enquiries. **Dance studio system** · Admissions, batches, and fees. **High school website** · Public school site. |
+| **Commerce and websites** | **Confectionery storefront** · Custom box builder, payment webhooks, and weight-based courier shipping. **Pharmacy storefront** · Pharmacist-assisted prescription-to-cart, checkout, and inventory batch tracking. **Herbal products storefront** · E-commerce. **Product catalogue** · Browsable catalogue. **Portfolio website** · Public portfolio. |
+
+## Technical skills
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-326B38?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/PHP-585C93?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Go-007D9C?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/MySQL-365F83?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-1767A6?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
 </p>
 
-<p align="center">
-  <img src="./activity-graph.svg" alt="Activity Graph" width="100%" />
-</p>
+**Frontend** · React, Next.js, Tailwind CSS, shadcn/ui<br>
+**APIs and data** · Node.js, Express, NestJS, PHP, Go, Prisma, MySQL, PostgreSQL, Redis<br>
+**Deployment** · Docker, GitHub Actions, AWS Lightsail, Linux, Nginx
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,100:0052D4&height=100&section=footer" width="100%" alt="Footer Wave" />
-</div>
+## Education and awards
+
+**B.Sc. Information Technology** · K.C. College, HSNC University, Mumbai · 2023–2026 · 8.21/10 CGPA
+
+- **2nd place** · Promptify, Jai Hind College · 35+ participants
+- **3rd place** · Birla College Hackathon · 50+ teams
