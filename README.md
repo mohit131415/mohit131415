@@ -11,13 +11,7 @@
 
   <br><br>
 
-  <table>
-    <tr>
-      <td align="center" width="33%"><strong>20+</strong><br>Systems delivered</td>
-      <td align="center" width="33%"><strong>5+</strong><br>E-commerce projects built</td>
-      <td align="center" width="33%"><strong>30+</strong><br>Daily ERP users</td>
-    </tr>
-  </table>
+  <img src="./assets/profile-impact.svg" width="960" alt="20+ systems delivered, 5+ e-commerce projects built, and 30+ daily ERP users">
 
   <p><a href="#selected-projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#technical-skills">Stack</a> · <a href="#github-activity">Activity</a></p>
 </div>
@@ -30,7 +24,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/project-correspondence.jpg" width="400" alt="Email and attachments moving into a reviewed project binder">
-      <h3>Steel correspondence workspace</h3>
+      <h3>Project correspondence workspace</h3>
       <p>Turns incoming email and attachments into reviewed project records.</p>
       <p><code>Next.js</code> <code>Express</code> <code>IMAP</code></p>
     </td>
@@ -58,7 +52,9 @@
 </table>
 
 <details>
-  <summary><strong>How the steel filing workflow works</strong></summary>
+  <summary><strong>How the filing workflow works</strong></summary>
+
+  <img src="./assets/project-filing-flow.svg" width="960" alt="Sync email, match it to a project, review the suggestion, and archive the PDF and attachments">
 
 1. Staff set up client contacts, projects, and matching tags.
 2. An IMAP worker imports email, groups replies, and suggests a project and folder.
@@ -76,7 +72,7 @@
 
 | Domain | Work |
 | --- | --- |
-| **Business operations** | Steel correspondence workspace, multi-tenant catering platform, financial CRM, and messaging SaaS |
+| **Business operations** | Project correspondence workspace, multi-tenant catering platform, financial CRM, and messaging SaaS |
 | **ERP and accounting** | Construction ERP, accounting platform, and studio equipment booking |
 | **Education** | Learning platform, academy portal, dance studio administration, and school website |
 | **Commerce and web** | Confectionery storefront, pharmacy storefront, herbal products storefront, product catalogue, and portfolio |

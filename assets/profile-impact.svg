@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title">
+  <title id="title">20+ systems delivered, 5+ e-commerce projects built, 30+ daily ERP users</title>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#152c3d"/>
+      <stop offset="1" stop-color="#0e1c29"/>
+    </linearGradient>
+    <style>
+      .value { font: 700 56px system-ui, sans-serif; fill: #f0f8fb; }
+      .label { font: 600 19px system-ui, sans-serif; fill: #d0e1eb; }
+      .icon { fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <g>
+    <rect x="1" y="1" width="306" height="148" rx="20" fill="url(#panel)" stroke="#315260"/>
+    <rect x="26" y="103" width="19" height="3" rx="1.5" fill="#75e3cb"/>
+    <text x="25" y="78" class="value">20+</text>
+    <text x="55" y="111" class="label">Systems delivered</text>
+    <rect x="226" y="28" width="53" height="53" rx="15" fill="#75e3cb" fill-opacity=".10"/>
+    <g transform="translate(238 40)" class="icon" color="#75e3cb">
+      <path d="m14 3 12 6-12 6L2 9l12-6Z"/><path d="m2 15 12 6 12-6m-24 6 12 6 12-6"/>
+    </g>
+  </g>
+  <g transform="translate(326)">
+    <rect x="1" y="1" width="306" height="148" rx="20" fill="url(#panel)" stroke="#315260"/>
+    <rect x="26" y="103" width="19" height="3" rx="1.5" fill="#ffc399"/>
+    <text x="25" y="78" class="value">5+</text>
+    <text x="55" y="111" class="label">E-commerce projects</text>
+    <rect x="226" y="28" width="53" height="53" rx="15" fill="#ffc399" fill-opacity=".10"/>
+    <g transform="translate(238 40)" class="icon" color="#ffc399">
+      <path d="M5 10h18l2 16H3l2-16Z"/><path d="M10 13V7a4 4 0 0 1 8 0v6"/>
+    </g>
+  </g>
+  <g transform="translate(652)">
+    <rect x="1" y="1" width="306" height="148" rx="20" fill="url(#panel)" stroke="#315260"/>
+    <rect x="26" y="103" width="19" height="3" rx="1.5" fill="#9abfff"/>
+    <text x="25" y="78" class="value">30+</text>
+    <text x="55" y="111" class="label">Daily ERP users</text>
+    <rect x="226" y="28" width="53" height="53" rx="15" fill="#9abfff" fill-opacity=".10"/>
+    <g transform="translate(237 40)" class="icon" color="#9abfff">
+      <circle cx="11" cy="9" r="4"/><path d="M3 26v-3a8 8 0 0 1 16 0v3M21 5a4 4 0 0 1 0 8m2 5a6 6 0 0 1 4 5v3"/>
+    </g>
+  </g>
+</svg>
