@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" aria-labelledby="title description">
+  <title id="title">Correspondence workspace demo</title>
+  <desc id="description">A sample email arrives with an attachment. The workspace suggests a project, a reviewer approves the suggestion, and a PDF and its attachment are filed in the project binder.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#102437"/>
+      <stop offset="1" stop-color="#0b1725"/>
+    </linearGradient>
+    <symbol id="envelope" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>
+    </symbol>
+    <symbol id="folder" viewBox="0 0 24 24">
+      <path d="M3 7a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+    </symbol>
+    <symbol id="file" viewBox="0 0 24 24">
+      <path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24">
+      <path d="m5 12 4 4L19 6"/>
+    </symbol>
+    <style>
+      text { font-family: system-ui, sans-serif; fill: #eaf4fb; }
+      .window-title { font-size: 21px; font-weight: 700; }
+      .heading { font-size: 19px; font-weight: 700; }
+      .body { font-size: 16px; font-weight: 550; }
+      .small { font-size: 14px; font-weight: 500; fill: #b5ccdb; }
+      .muted { fill: #acd0e0; }
+      .accent { fill: #91efd9; }
+      .icon { fill: none; stroke: #9ee7db; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+      .panel { fill: #0e1e30; stroke: #29465c; }
+      .phase { opacity: 0; }
+      .complete { opacity: 1; }
+      .cursor { opacity: 0; }
+      @media (prefers-reduced-motion: no-preference) {
+        .phase { animation: step 12s linear infinite both; }
+        .import { animation-delay: 0s; }
+        .match { animation-delay: -9s; }
+        .review { animation-delay: -6s; }
+        .complete { animation-delay: -3s; }
+        .cursor { animation: cursor 12s ease infinite both; }
+      }
+      @keyframes step {
+        0%, 21% { opacity: 1; }
+        24%, 98% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes cursor {
+        0%, 49%, 75%, 100% { opacity: 0; }
+        55%, 69% { opacity: 1; }
+        55% { transform: translate(23px, 15px); }
+        69%, 75% { transform: translate(0, 0); }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="392" rx="24" fill="url(#surface)" stroke="#365469"/>
+  <path d="M1 61h958" stroke="#365469"/>
+  <circle cx="29" cy="31" r="5" fill="#f69083"/><circle cx="47" cy="31" r="5" fill="#ffd28d"/><circle cx="65" cy="31" r="5" fill="#75e3c9"/>
+  <text x="90" y="38" class="window-title">Correspondence workspace</text>
+  <rect x="806" y="17" width="125" height="28" rx="14" fill="#173245" stroke="#34566c"/>
+  <text x="869" y="36" class="small" text-anchor="middle">Sample data</text>
+
+  <rect x="24" y="83" width="345" height="231" rx="14" class="panel"/>
+  <text x="42" y="111" class="heading">Inbox</text>
+  <rect x="39" y="128" width="315" height="69" rx="10" fill="#162d42" stroke="#42667d"/>
+  <use href="#envelope" x="52" y="141" width="27" height="27" class="icon"/>
+  <text x="90" y="157" class="body">Schedule update</text>
+  <text x="90" y="178" class="small">Project team · 1 attachment</text>
+  <path d="M40 214h312m-312 46h312" stroke="#29465c"/>
+  <text x="56" y="240" class="small">Site visit notes</text><text x="56" y="285" class="small">Delivery confirmation</text>
+
+  <rect x="389" y="83" width="547" height="231" rx="14" class="panel"/>
+  <text x="410" y="111" class="heading">Review and file</text>
+
+  <g class="phase import">
+    <path d="M40 138v48" stroke="#87eed5" stroke-width="3" stroke-linecap="round"/>
+    <use href="#envelope" x="410" y="143" width="28" height="28" class="icon"/>
+    <text x="451" y="166" class="heading">New email imported</text>
+    <text x="410" y="207" class="body muted">The inbox received a message and its attachment.</text>
+    <rect x="410" y="228" width="180" height="34" rx="8" fill="#142e42" stroke="#35566c"/>
+    <text x="424" y="250" class="small">schedule-update.pdf</text>
+  </g>
+  <g class="phase match">
+    <use href="#folder" x="410" y="143" width="28" height="28" class="icon"/>
+    <text x="451" y="166" class="heading">Suggested project</text>
+    <rect x="410" y="189" width="502" height="63" rx="10" fill="#183448" stroke="#4d8889"/>
+    <text x="427" y="215" class="body">Warehouse Expansion</text>
+    <text x="427" y="237" class="small">Project binder / Correspondence</text>
+  </g>
+  <g class="phase review">
+    <text x="410" y="151" class="small">FILING DESTINATION</text>
+    <text x="410" y="177" class="heading">Warehouse Expansion</text>
+    <text x="410" y="204" class="small">Project binder / Correspondence</text>
+    <rect x="410" y="228" width="153" height="42" rx="10" fill="#82ebcf"/>
+    <text x="487" y="255" class="body" text-anchor="middle" style="fill:#102c2b">Approve &amp; file</text>
+    <rect x="574" y="228" width="80" height="42" rx="10" fill="#132639" stroke="#3a586e"/>
+    <text x="614" y="255" class="body" text-anchor="middle">Skip</text>
+  </g>
+  <g class="phase complete">
+    <rect x="410" y="132" width="502" height="48" rx="10" fill="#153b3b" stroke="#4e8f86"/>
+    <use href="#check" x="421" y="143" width="25" height="25" class="icon"/>
+    <text x="457" y="161" class="heading accent">Filed in project binder</text>
+    <use href="#file" x="415" y="198" width="24" height="24" class="icon"/>
+    <text x="451" y="216" class="body">Correspondence memo.pdf</text>
+    <use href="#file" x="415" y="236" width="24" height="24" class="icon"/>
+    <text x="451" y="254" class="body">schedule-update.pdf</text>
+    <text x="415" y="287" class="small">Reviewer and filing destination recorded</text>
+  </g>
+  <path class="cursor" d="M514 251v23l5-5 5 9 4-2-5-9 7-1Z" fill="#eaf4fb" stroke="#102437" stroke-width="1.8"/>
+
+  <g class="small" text-anchor="middle">
+    <text x="129" y="366">Import</text><text x="363" y="366">Match</text>
+    <text x="597" y="366">Review</text><text x="831" y="366">Archive</text>
+  </g>
+  <g fill="#28475b">
+    <rect x="25" y="333" width="208" height="4" rx="2"/><rect x="259" y="333" width="208" height="4" rx="2"/>
+    <rect x="493" y="333" width="208" height="4" rx="2"/><rect x="727" y="333" width="208" height="4" rx="2"/>
+  </g>
+  <g fill="#82ebcf">
+    <rect x="25" y="333" width="208" height="4" rx="2" class="phase import"/>
+    <rect x="259" y="333" width="208" height="4" rx="2" class="phase match"/>
+    <rect x="493" y="333" width="208" height="4" rx="2" class="phase review"/>
+    <rect x="727" y="333" width="208" height="4" rx="2" class="phase complete"/>
+  </g>
+</svg>

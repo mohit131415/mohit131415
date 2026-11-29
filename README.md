@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./assets/profile-desk.gif" width="100%" alt="Animated workstation with a developer seen from behind, two monitors, and a MacBook on a raised stand">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-desk-poster.jpg">
+    <img src="./assets/profile-desk.gif" width="100%" alt="Workstation with a developer seen from behind, two monitors, and a MacBook on a raised stand">
+  </picture>
 
   <h1>Mohit Lalwani</h1>
   <p><strong>Full Stack Web Developer at Masys Tech Solutions</strong> · Mumbai, India</p>
@@ -13,8 +16,28 @@
 
   <img src="./assets/profile-impact.svg" width="960" alt="20+ systems delivered, 5+ e-commerce projects built, and 30+ daily ERP users">
 
-  <p><a href="#selected-projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#technical-skills">Stack</a> · <a href="#github-activity">Activity</a></p>
+  <p><a href="#featured-work">Demo</a> · <a href="#selected-projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#technical-skills">Stack</a></p>
 </div>
+
+## Featured work
+
+### Project correspondence workspace
+
+<img src="./assets/project-filing-demo.svg" width="960" alt="Animated sample workflow showing email import, project matching, reviewer approval, and a PDF memo filed with its attachment">
+
+<details>
+  <summary><strong>Workflow and stack</strong></summary>
+
+  <img src="./assets/project-filing-flow.svg" width="960" alt="Four filing stages: sync, match, review, and archive">
+
+1. Staff set up client contacts, projects, and matching tags.
+2. An IMAP worker imports email, groups replies, and suggests a project and folder.
+3. Staff confirm the destination, change it, or skip the conversation.
+4. Approved messages become PDF memos filed with their attachments. Live updates show progress, and activity logs record review actions.
+
+**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker · [Project illustration](./assets/project-correspondence.jpg)
+
+</details>
 
 ## Selected projects
 
@@ -23,10 +46,10 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/project-correspondence.jpg" width="400" alt="Email and attachments moving into a reviewed project binder">
-      <h3>Project correspondence workspace</h3>
-      <p>Turns incoming email and attachments into reviewed project records.</p>
-      <p><code>Next.js</code> <code>Express</code> <code>IMAP</code></p>
+      <img src="./assets/project-commerce.jpg" width="400" alt="Build-your-own confectionery box beside a shopping bag and order confirmation">
+      <h3>E-commerce storefront</h3>
+      <p>Custom box builder, payment webhooks, and weight-based courier delivery.</p>
+      <p><code>React</code> <code>PHP</code> <code>Redis</code></p>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/project-erp.jpg" width="400" alt="Warehouse stock, an inventory ledger, and a dispatch truck">
@@ -43,27 +66,13 @@
       <p><code>Next.js</code> <code>Prisma</code> <code>LiveKit</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/project-commerce.jpg" width="400" alt="Build-your-own confectionery box beside a shopping bag and order confirmation">
-      <h3>E-commerce storefront</h3>
-      <p>Custom box builder, payment webhooks, and weight-based courier delivery.</p>
-      <p><code>React</code> <code>PHP</code> <code>Redis</code></p>
+      <img src="./assets/project-catering.jpg" width="400" alt="Catering tray, takeaway containers, and a kitchen order checklist">
+      <h3>Multi-tenant catering platform</h3>
+      <p>Quotations, kitchen orders, and dispatch with permissions scoped to each kitchen.</p>
+      <p><code>Next.js</code> <code>Express</code> <code>MySQL</code></p>
     </td>
   </tr>
 </table>
-
-<details>
-  <summary><strong>How the filing workflow works</strong></summary>
-
-  <img src="./assets/project-filing-flow.svg" width="960" alt="Sync email, match it to a project, review the suggestion, and archive the PDF and attachments">
-
-1. Staff set up client contacts, projects, and matching tags.
-2. An IMAP worker imports email, groups replies, and suggests a project and folder.
-3. Staff confirm the destination, change it, or skip the conversation.
-4. Approved messages become PDF memos filed with their attachments. Live updates show progress, and activity logs record review actions.
-
-**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker
-
-</details>
 
 <details>
   <summary><strong>Project wall and full index</strong></summary>
