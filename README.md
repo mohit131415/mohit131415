@@ -13,8 +13,19 @@
   </p>
 
   <p><strong>20+ systems delivered</strong> · <strong>5+ e-commerce projects built</strong> · <strong>3 engineers led on an ERP used by 30+ people daily</strong></p>
-  <p><a href="#selected-projects">Selected projects</a> · <a href="#project-index">Project index</a> · <a href="#technical-skills">Technical skills</a></p>
+  <p><a href="#selected-projects">Selected projects</a> · <a href="#project-index">Project index</a> · <a href="#technical-skills">Technical skills</a> · <a href="#github-activity">GitHub activity</a></p>
 </div>
+
+## About me
+
+```console
+mohit@macbook:~$ whoami
+Mohit Lalwani · Full Stack Web Developer
+
+mohit@macbook:~$ cat focus.txt
+Business workflows · Customer portals · Admin tools
+From SQL and APIs through integrations and deployment
+```
 
 ## Experience
 
@@ -40,45 +51,81 @@ I built a client and project workspace for a steel-industry team. It turns email
 
 **Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker
 
-### Construction ERP
+### Production projects
 
-Led a three-engineer team building an ERP used by 30+ people daily. Implemented stock reconciliation, transaction locking for material dispatch, and role-based reporting. **React · PHP · MySQL**
-
-### Learning management platform
-
-Built the course storefront, learner app, and admin console. Checkout creates the order and enrolls the learner in one database transaction. Teachers manage curriculum and assessments and run live classes through LiveKit. **Next.js · Express · Prisma · MySQL · LiveKit**
-
-### Multi-tenant catering platform
-
-Built customer and kitchen-admin portals that follow an order from quotation through dispatch and payment. Each kitchen manages its own catalog, expenses, staff permissions, and activity history. **Next.js · Express · Prisma · MySQL**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Construction ERP</h4>
+      <p>Led three engineers building an ERP used by 30+ people daily. Implemented stock reconciliation, transaction locking for material dispatch, and role-based reporting.</p>
+      <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Learning management platform</h4>
+      <p>Built a course storefront, learner app, and admin console. Checkout creates the order and enrolls the learner in one transaction. Teachers run live classes through LiveKit.</p>
+      <p><code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code> <code>LiveKit</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Multi-tenant catering platform</h4>
+      <p>Built customer and kitchen-admin portals for quotations, dispatch, and payments, with separate catalogs, expenses, and staff permissions for each kitchen.</p>
+      <p><code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Confectionery storefront</h4>
+      <p>Built a custom box builder, payment webhooks, and weight-based delivery through courier integrations.</p>
+      <p><code>React</code> <code>PHP</code> <code>MySQL</code> <code>Redis</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Project index
 
-[View the project wall at full size](./assets/profile-project-wall.jpg)
+<p>
+  <a href="./assets/profile-project-wall.jpg"><img src="./assets/profile-project-wall.jpg" width="280" alt="Illustrated project wall with sketches for document filing, inventory, learning, commerce, and other projects"></a>
+</p>
 
 | Domain | Projects |
 | --- | --- |
-| **SaaS and business operations** | [Steel correspondence workspace](#steel-project-correspondence-workspace) · Email review and project filing. [Catering platform](#multi-tenant-catering-platform) · Quotations and kitchen operations. **Financial CRM** · Leads, client families, investments, insurance, and reporting. **Messaging SaaS** · Concurrent messaging instances, scheduling, and automated deployment. |
-| **ERP, accounting, and booking** | [Construction ERP](#construction-erp) · Stock reconciliation, material dispatch, and reporting. **Accounting platform** · Business accounting workflows. **Studio booking system** · Equipment reservations. |
-| **Education** | [Learning management platform](#learning-management-platform) · Course checkout, assessments, and live classes. **Academy portal** · Attendance, leave, and enquiries. **Dance studio system** · Admissions, batches, and fees. **High school website** · Public school site. |
+| **SaaS and business operations** | [Steel correspondence workspace](#steel-project-correspondence-workspace) · Email review and project filing. **Catering platform** · Quotations and kitchen operations. **Financial CRM** · Leads, client families, investments, insurance, and reporting. **Messaging SaaS** · Concurrent messaging instances, scheduling, and automated deployment. |
+| **ERP, accounting, and booking** | **Construction ERP** · Stock reconciliation, material dispatch, and reporting. **Accounting platform** · Business accounting workflows. **Studio booking system** · Equipment reservations. |
+| **Education** | **Learning management platform** · Course checkout, assessments, and live classes. **Academy portal** · Attendance, leave, and enquiries. **Dance studio system** · Admissions, batches, and fees. **High school website** · Public school site. |
 | **Commerce and websites** | **Confectionery storefront** · Custom box builder, payment webhooks, and weight-based courier shipping. **Pharmacy storefront** · Pharmacist-assisted prescription-to-cart, checkout, and inventory batch tracking. **Herbal products storefront** · E-commerce. **Product catalogue** · Browsable catalogue. **Portfolio website** · Public portfolio. |
 
 ## Technical skills
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Node.js-326B38?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/PHP-585C93?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Go-007D9C?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/MySQL-365F83?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Docker-1767A6?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,php,go,prisma,mysql,postgres,redis,docker,githubactions,aws&amp;perline=8&amp;theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, NestJS, PHP, Go, Prisma, MySQL, PostgreSQL, Redis, Docker, GitHub Actions, and AWS">
 </p>
 
 **Frontend** · React, Next.js, Tailwind CSS, shadcn/ui<br>
 **APIs and data** · Node.js, Express, NestJS, PHP, Go, Prisma, MySQL, PostgreSQL, Redis<br>
 **Deployment** · Docker, GitHub Actions, AWS Lightsail, Linux, Nginx
+
+## GitHub activity
+
+<p>
+  <a href="https://github.com/mohit131415?achievement=pull-shark&amp;tab=achievements"><img src="https://img.shields.io/badge/Pull_Shark-x2-0969DA?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Pull Shark level 2"></a>
+  <a href="https://github.com/mohit131415?achievement=quickdraw&amp;tab=achievements"><img src="https://img.shields.io/badge/Achievement-Quickdraw-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Quickdraw achievement"></a>
+  <a href="https://github.com/mohit131415?achievement=yolo&amp;tab=achievements"><img src="https://img.shields.io/badge/Achievement-YOLO-1A7F37?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub YOLO achievement"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohit131415/mohit131415/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/mohit131415/mohit131415/output/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution grid" width="850">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./github-metrics.svg" width="480" alt="GitHub metrics with repository activity, most-used languages, and contribution calendar">
+</p>
+
+<details>
+  <summary>Activity graph snapshot</summary>
+  <img src="./activity-graph.svg" width="850" alt="Saved snapshot of my contribution activity graph">
+</details>
 
 ## Education and awards
 
@@ -86,3 +133,5 @@ Built customer and kitchen-admin portals that follow an order from quotation thr
 
 - **2nd place** · Promptify, Jai Hind College · 35+ participants
 - **3rd place** · Birla College Hackathon · 50+ teams
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1B29,100:247E83&amp;height=70&amp;section=footer" width="100%" alt="">
