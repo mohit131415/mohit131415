@@ -27,22 +27,13 @@ Business workflows · Customer portals · Admin tools
 From SQL and APIs through integrations and deployment
 ```
 
-## Experience
-
-**Masys Tech Solutions · Full Stack Web Developer** · Aug 2026–Present<br>
-Delivered 6+ web applications across education, catering, financial services, and business operations with Next.js, Express, Prisma, and MySQL. Built customer portals and admin dashboards with role-based permissions, including attendance, leave, and enquiry workflows, plus admissions, batch management, and fee collection.
-
-**NN Solutions · Full Stack Developer (project-based)** · Apr 2025–Jul 2026<br>
-Delivered 14+ production applications across e-commerce and accounting. Built a PHP MVC framework reused in 5+ client projects and handled integrations and deployment.
-
-**NN Solutions · Software Developer Trainee** · Nov 2024–Mar 2025<br>
-Contributed to accounting modules, storefronts, and REST APIs using PHP, React, and MySQL.
-
 ## Selected projects
 
 ### Steel project correspondence workspace
 
-I built a client and project workspace for a steel-industry team. It turns email correspondence and attachments into a project record that staff can review and find later.
+**What I built** · A client and project workspace that turns correspondence and attachments into a project record staff can find later.
+
+**Engineering detail** · The background worker proposes a filing location. Staff can change it or skip filing, and the system records who approved the final destination.
 
 1. **Set up client records.** Staff add client contacts, projects, and tags used to match incoming mail.
 2. **Sync and match correspondence.** An IMAP worker imports messages, groups replies into conversations, and suggests a client or project based on known contacts and project details.
@@ -57,28 +48,50 @@ I built a client and project workspace for a steel-industry team. It turns email
   <tr>
     <td width="50%" valign="top">
       <h4>Construction ERP</h4>
-      <p>Led three engineers building an ERP used by 30+ people daily. Implemented stock reconciliation, transaction locking for material dispatch, and role-based reporting.</p>
+      <p><strong>What I built</strong> · Led three engineers delivering an ERP for 30+ daily users, covering material dispatch, stock reconciliation, and reporting.</p>
+      <p><strong>Engineering detail</strong> · Transaction locking keeps dispatch and stock updates consistent when operators work concurrently.</p>
       <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>Learning management platform</h4>
-      <p>Built a course storefront, learner app, and admin console. Checkout creates the order and enrolls the learner in one transaction. Teachers run live classes through LiveKit.</p>
+      <p><strong>What I built</strong> · A course storefront, admin console, and learner app with live classes through LiveKit.</p>
+      <p><strong>Engineering detail</strong> · Checkout creates the order and enrollment in one database transaction, so both records are saved together.</p>
       <p><code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code> <code>LiveKit</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Multi-tenant catering platform</h4>
-      <p>Built customer and kitchen-admin portals for quotations, dispatch, and payments, with separate catalogs, expenses, and staff permissions for each kitchen.</p>
+      <p><strong>What I built</strong> · Customer and kitchen-admin portals for quotations, dispatch, payments, and expenses.</p>
+      <p><strong>Engineering detail</strong> · Catalogs, order workflows, and staff permissions are scoped by organization.</p>
       <p><code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>Confectionery storefront</h4>
-      <p>Built a custom box builder, payment webhooks, and weight-based delivery through courier integrations.</p>
+      <p><strong>What I built</strong> · A storefront, admin panel, and API with a custom box builder and courier integrations.</p>
+      <p><strong>Engineering detail</strong> · Payment webhooks update orders, and package weight informs delivery pricing.</p>
       <p><code>React</code> <code>PHP</code> <code>MySQL</code> <code>Redis</code></p>
     </td>
   </tr>
 </table>
+
+## Experience
+
+**Masys Tech Solutions · Full Stack Web Developer** · Aug 2026–Present<br>
+Delivered 6+ web applications across education, catering, financial services, and business operations with Next.js, Express, Prisma, and MySQL. Built customer portals and admin dashboards with role-based permissions, including attendance, leave, and enquiry workflows, plus admissions, batch management, and fee collection.
+
+**NN Solutions · Full Stack Developer (project-based)** · Apr 2025–Jul 2026<br>
+Delivered 14+ production applications across e-commerce and accounting. Built a PHP MVC framework reused in 5+ client projects and handled integrations and deployment.
+
+**NN Solutions · Software Developer Trainee** · Nov 2024–Mar 2025<br>
+Contributed to accounting modules, storefronts, and REST APIs using PHP, React, and MySQL.
+
+## Hackathon awards
+
+| Placement | Event | Field |
+| --- | --- | --- |
+| **2nd place** | Promptify · Jai Hind College | 35+ participants |
+| **3rd place** | Birla College Hackathon | 50+ teams |
 
 ## Project index
 
@@ -127,11 +140,8 @@ I built a client and project workspace for a steel-industry team. It turns email
   <img src="./activity-graph.svg" width="850" alt="Saved snapshot of my contribution activity graph">
 </details>
 
-## Education and awards
+## Education
 
 **B.Sc. Information Technology** · K.C. College, HSNC University, Mumbai · 2023–2026 · 8.21/10 CGPA
-
-- **2nd place** · Promptify, Jai Hind College · 35+ participants
-- **3rd place** · Birla College Hackathon · 50+ teams
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1B29,100:247E83&amp;height=70&amp;section=footer" width="100%" alt="">
