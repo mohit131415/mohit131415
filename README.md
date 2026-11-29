@@ -1,22 +1,109 @@
 <div align="center">
-  <img src="./assets/profile-desk.gif" width="100%" alt="Photorealistic workstation with a developer seen from behind, two monitors showing code and business workflows, and a MacBook on a raised stand at the far right">
+  <img src="./assets/profile-desk.gif" width="100%" alt="Animated workstation with a developer seen from behind, two monitors, and a MacBook on a raised stand">
 
   <h1>Mohit Lalwani</h1>
-
   <p><strong>Full Stack Web Developer at Masys Tech Solutions</strong> · Mumbai, India</p>
-  <p>I build SaaS, ERP, and e-commerce applications, from database design and API integrations to customer portals, admin dashboards, and deployment.</p>
+  <p>SaaS, ERP, and e-commerce, from the database to the customer interface.</p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/mohit-lalwani-6a588b28b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-    <a href="mailto:lalwanimohit858@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Mohit"></a>
-    <a href="https://github.com/mohit131415?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Public repositories"></a>
-  </p>
+  <a href="https://www.linkedin.com/in/mohit-lalwani-6a588b28b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:lalwanimohit858@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Mohit"></a>
+  <a href="https://github.com/mohit131415?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Public repositories"></a>
 
-  <p><strong>20+ systems delivered</strong> · <strong>5+ e-commerce projects built</strong> · <strong>3 engineers led on an ERP used by 30+ people daily</strong></p>
-  <p><a href="#selected-projects">Selected projects</a> · <a href="#project-index">Project index</a> · <a href="#technical-skills">Technical skills</a> · <a href="#github-activity">GitHub activity</a></p>
+  <br><br>
+
+  <table>
+    <tr>
+      <td align="center" width="33%"><strong>20+</strong><br>Systems delivered</td>
+      <td align="center" width="33%"><strong>5+</strong><br>E-commerce projects built</td>
+      <td align="center" width="33%"><strong>30+</strong><br>Daily ERP users</td>
+    </tr>
+  </table>
+
+  <p><a href="#selected-projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#technical-skills">Stack</a> · <a href="#github-activity">Activity</a></p>
 </div>
 
-## About me
+## Selected projects
+
+*Illustrated project previews*
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/project-correspondence.jpg" width="400" alt="Email and attachments moving into a reviewed project binder">
+      <h3>Steel correspondence workspace</h3>
+      <p>Turns incoming email and attachments into reviewed project records.</p>
+      <p><code>Next.js</code> <code>Express</code> <code>IMAP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/project-erp.jpg" width="400" alt="Warehouse stock, an inventory ledger, and a dispatch truck">
+      <h3>Construction ERP</h3>
+      <p>Led three engineers. Transaction locks synchronize stock and dispatch updates.</p>
+      <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/project-learning.jpg" width="400" alt="Online course player with lesson tiles and an assessment checklist">
+      <h3>Learning platform</h3>
+      <p>Course checkout saves the order and enrolls the learner in one transaction.</p>
+      <p><code>Next.js</code> <code>Prisma</code> <code>LiveKit</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/project-commerce.jpg" width="400" alt="Build-your-own confectionery box beside a shopping bag and order confirmation">
+      <h3>E-commerce storefront</h3>
+      <p>Custom box builder, payment webhooks, and weight-based courier delivery.</p>
+      <p><code>React</code> <code>PHP</code> <code>Redis</code></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>How the steel filing workflow works</strong></summary>
+
+1. Staff set up client contacts, projects, and matching tags.
+2. An IMAP worker imports email, groups replies, and suggests a project and folder.
+3. Staff confirm the destination, change it, or skip the conversation.
+4. Approved messages become PDF memos filed with their attachments. Live updates show progress, and activity logs record review actions.
+
+**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker
+
+</details>
+
+<details>
+  <summary><strong>Project wall and full index</strong></summary>
+
+<p><a href="./assets/profile-project-wall.jpg"><img src="./assets/profile-project-wall.jpg" width="280" alt="A wall of sixteen icon sketches representing the projects in this portfolio"></a></p>
+
+| Domain | Work |
+| --- | --- |
+| **Business operations** | Steel correspondence workspace, multi-tenant catering platform, financial CRM, and messaging SaaS |
+| **ERP and accounting** | Construction ERP, accounting platform, and studio equipment booking |
+| **Education** | Learning platform, academy portal, dance studio administration, and school website |
+| **Commerce and web** | Confectionery storefront, pharmacy storefront, herbal products storefront, product catalogue, and portfolio |
+
+</details>
+
+## Experience
+
+| Role | Work |
+| --- | --- |
+| **Masys Tech Solutions** · Full Stack Web Developer<br>Aug 2026–Present | Delivered **6+ apps** across education, catering, finance, and business operations. |
+| **NN Solutions** · Full Stack Developer, project-based<br>Apr 2025–Jul 2026 | Delivered **14+ production applications** and built a PHP MVC framework reused in **5+ client projects**. |
+| **NN Solutions** · Software Developer Trainee<br>Nov 2024–Mar 2025 | Built accounting modules, storefront features, and REST API endpoints. |
+
+**Hackathons** · 🥈 Promptify, Jai Hind College · 35+ participants<br>
+🥉 Birla College Hackathon · 50+ teams
+
+**Education** · B.Sc. Information Technology · K.C. College, HSNC University · 8.21/10 CGPA
+
+## Technical skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,php,go,prisma,mysql,postgres,redis,docker,githubactions,aws&amp;perline=8&amp;theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, NestJS, PHP, Go, Prisma, MySQL, PostgreSQL, Redis, Docker, GitHub Actions, and AWS">
+</p>
+
+<details>
+  <summary><strong>Terminal intro</strong></summary>
 
 ```console
 mohit@macbook:~$ whoami
@@ -27,98 +114,11 @@ Business workflows · Customer portals · Admin tools
 From SQL and APIs through integrations and deployment
 ```
 
-## Selected projects
-
-### Steel project correspondence workspace
-
-**What I built** · A client and project workspace that turns correspondence and attachments into a project record staff can find later.
-
-**Engineering detail** · The background worker proposes a filing location. Staff can change it or skip filing, and the system records who approved the final destination.
-
-1. **Set up client records.** Staff add client contacts, projects, and tags used to match incoming mail.
-2. **Sync and match correspondence.** An IMAP worker imports messages, groups replies into conversations, and suggests a client or project based on known contacts and project details.
-3. **Review the suggested filing.** Staff confirm or change the project and binder folder, or skip the conversation.
-4. **Archive the record.** Approved messages become PDF memos filed with their attachments in the project binder. Activity logs capture review actions, and live updates show filing progress.
-
-**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker
-
-### Production projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Construction ERP</h4>
-      <p><strong>What I built</strong> · Led three engineers delivering an ERP for 30+ daily users, covering material dispatch, stock reconciliation, and reporting.</p>
-      <p><strong>Engineering detail</strong> · Transaction locking keeps dispatch and stock updates consistent when operators work concurrently.</p>
-      <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Learning management platform</h4>
-      <p><strong>What I built</strong> · A course storefront, admin console, and learner app with live classes through LiveKit.</p>
-      <p><strong>Engineering detail</strong> · Checkout creates the order and enrollment in one database transaction, so both records are saved together.</p>
-      <p><code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code> <code>LiveKit</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Multi-tenant catering platform</h4>
-      <p><strong>What I built</strong> · Customer and kitchen-admin portals for quotations, dispatch, payments, and expenses.</p>
-      <p><strong>Engineering detail</strong> · Catalogs, order workflows, and staff permissions are scoped by organization.</p>
-      <p><code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Confectionery storefront</h4>
-      <p><strong>What I built</strong> · A storefront, admin panel, and API with a custom box builder and courier integrations.</p>
-      <p><strong>Engineering detail</strong> · Payment webhooks update orders, and package weight informs delivery pricing.</p>
-      <p><code>React</code> <code>PHP</code> <code>MySQL</code> <code>Redis</code></p>
-    </td>
-  </tr>
-</table>
-
-## Experience
-
-**Masys Tech Solutions · Full Stack Web Developer** · Aug 2026–Present<br>
-Delivered 6+ web applications across education, catering, financial services, and business operations with Next.js, Express, Prisma, and MySQL. Built customer portals and admin dashboards with role-based permissions, including attendance, leave, and enquiry workflows, plus admissions, batch management, and fee collection.
-
-**NN Solutions · Full Stack Developer (project-based)** · Apr 2025–Jul 2026<br>
-Delivered 14+ production applications across e-commerce and accounting. Built a PHP MVC framework reused in 5+ client projects and handled integrations and deployment.
-
-**NN Solutions · Software Developer Trainee** · Nov 2024–Mar 2025<br>
-Contributed to accounting modules, storefronts, and REST APIs using PHP, React, and MySQL.
-
-## Hackathon awards
-
-| Placement | Event | Field |
-| --- | --- | --- |
-| **2nd place** | Promptify · Jai Hind College | 35+ participants |
-| **3rd place** | Birla College Hackathon | 50+ teams |
-
-## Project index
-
-<p>
-  <a href="./assets/profile-project-wall.jpg"><img src="./assets/profile-project-wall.jpg" width="280" alt="Illustrated project wall with sketches for document filing, inventory, learning, commerce, and other projects"></a>
-</p>
-
-| Domain | Projects |
-| --- | --- |
-| **SaaS and business operations** | [Steel correspondence workspace](#steel-project-correspondence-workspace) · Email review and project filing. **Catering platform** · Quotations and kitchen operations. **Financial CRM** · Leads, client families, investments, insurance, and reporting. **Messaging SaaS** · Concurrent messaging instances, scheduling, and automated deployment. |
-| **ERP, accounting, and booking** | **Construction ERP** · Stock reconciliation, material dispatch, and reporting. **Accounting platform** · Business accounting workflows. **Studio booking system** · Equipment reservations. |
-| **Education** | **Learning management platform** · Course checkout, assessments, and live classes. **Academy portal** · Attendance, leave, and enquiries. **Dance studio system** · Admissions, batches, and fees. **High school website** · Public school site. |
-| **Commerce and websites** | **Confectionery storefront** · Custom box builder, payment webhooks, and weight-based courier shipping. **Pharmacy storefront** · Pharmacist-assisted prescription-to-cart, checkout, and inventory batch tracking. **Herbal products storefront** · E-commerce. **Product catalogue** · Browsable catalogue. **Portfolio website** · Public portfolio. |
-
-## Technical skills
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,php,go,prisma,mysql,postgres,redis,docker,githubactions,aws&amp;perline=8&amp;theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, NestJS, PHP, Go, Prisma, MySQL, PostgreSQL, Redis, Docker, GitHub Actions, and AWS">
-</p>
-
-**Frontend** · React, Next.js, Tailwind CSS, shadcn/ui<br>
-**APIs and data** · Node.js, Express, NestJS, PHP, Go, Prisma, MySQL, PostgreSQL, Redis<br>
-**Deployment** · Docker, GitHub Actions, AWS Lightsail, Linux, Nginx
+</details>
 
 ## GitHub activity
 
-<p>
+<p align="center">
   <a href="https://github.com/mohit131415?achievement=pull-shark&amp;tab=achievements"><img src="https://img.shields.io/badge/Pull_Shark-x2-0969DA?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Pull Shark level 2"></a>
   <a href="https://github.com/mohit131415?achievement=quickdraw&amp;tab=achievements"><img src="https://img.shields.io/badge/Achievement-Quickdraw-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Quickdraw achievement"></a>
   <a href="https://github.com/mohit131415?achievement=yolo&amp;tab=achievements"><img src="https://img.shields.io/badge/Achievement-YOLO-1A7F37?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub YOLO achievement"></a>
@@ -131,17 +131,10 @@ Contributed to accounting modules, storefronts, and REST APIs using PHP, React, 
   </picture>
 </p>
 
-<p align="center">
-  <img src="./github-metrics.svg" width="480" alt="GitHub metrics with repository activity, most-used languages, and contribution calendar">
-</p>
-
 <details>
-  <summary>Activity graph snapshot</summary>
+  <summary><strong>Metrics and activity graph</strong></summary>
+  <p align="center"><img src="./github-metrics.svg" width="480" alt="GitHub metrics with repository activity, languages, and contribution calendar"></p>
   <img src="./activity-graph.svg" width="850" alt="Saved snapshot of my contribution activity graph">
 </details>
-
-## Education
-
-**B.Sc. Information Technology** · K.C. College, HSNC University, Mumbai · 2023–2026 · 8.21/10 CGPA
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1B29,100:247E83&amp;height=70&amp;section=footer" width="100%" alt="">
