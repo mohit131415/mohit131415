@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="172" viewBox="0 0 960 172" role="img" aria-labelledby="title">
-  <title id="title">Filing workflow. Sync email, match it to a project, review the suggestion, and archive the PDF and attachments.</title>
+  <title id="title">Email workflow. Receive a message, process its contents, review it, and choose the next action.</title>
   <defs>
     <linearGradient id="surface" x2="1" y2="1">
       <stop stop-color="#152d40"/>
@@ -19,7 +19,7 @@
     <g transform="translate(-14 43)" class="icon">
       <rect x="2" y="5" width="24" height="18" rx="3"/><path d="m3 7 11 8L25 7"/>
     </g>
-    <text y="118" class="label">Sync email</text>
+    <text y="118" class="label">Receive</text>
     <text y="143" class="note">IMAP intake</text>
   </g>
   <g transform="translate(369)" text-anchor="middle" color="#aebeef">
@@ -27,8 +27,8 @@
     <g transform="translate(-14 43)" class="icon">
       <circle cx="11" cy="11" r="7"/><path d="m17 17 7 7M11 8v6m-3-3h6"/>
     </g>
-    <text y="118" class="label">Match</text>
-    <text y="143" class="note">Suggest a project</text>
+    <text y="118" class="label">Process</text>
+    <text y="143" class="note">Group and extract</text>
   </g>
   <g transform="translate(609)" text-anchor="middle" color="#ffc399">
     <circle cy="57" r="29" fill="#392e30" stroke="currentColor" stroke-opacity=".6"/>
@@ -36,14 +36,14 @@
       <rect x="5" y="5" width="18" height="20" rx="3"/><path d="M10 3h8v5h-8zm0 13 3 3 6-6"/>
     </g>
     <text y="118" class="label">Review</text>
-    <text y="143" class="note">Confirm or skip</text>
+    <text y="143" class="note">Inspect the message</text>
   </g>
   <g transform="translate(849)" text-anchor="middle" color="#75e3cb">
     <circle cy="57" r="29" fill="#163636" stroke="currentColor" stroke-opacity=".65"/>
     <g transform="translate(-14 43)" class="icon">
-      <path d="M3 8a2 2 0 0 1 2-2h6l3 3h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 13h22"/>
+      <path d="M3 14h7m0 0 6-8h9m-15 8 6 8h9m-4-20 4 4-4 4m0 8 4 4-4 4"/>
     </g>
-    <text y="118" class="label">Archive</text>
-    <text y="143" class="note">PDF and attachments</text>
+    <text y="118" class="label">Handle</text>
+    <text y="143" class="note">Choose the next action</text>
   </g>
 </svg>

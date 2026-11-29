@@ -23,21 +23,30 @@
 
 ### Project correspondence workspace
 
-<img src="./assets/project-filing-demo.svg" width="960" alt="Animated sample workflow showing email import, project matching, reviewer approval, and a PDF memo filed with its attachment">
+<img src="./assets/project-filing-demo.svg" width="960" alt="Animated sample workflow showing incoming email being processed, reviewed, and handled with attachments stored locally">
 
 <details>
-  <summary><strong>Workflow and stack</strong></summary>
+  <summary><strong>Workflow and deployment</strong></summary>
 
-  <img src="./assets/project-filing-flow.svg" width="960" alt="Four filing stages: sync, match, review, and archive">
+  <img src="./assets/project-filing-flow.svg" width="960" alt="Four email processing stages: receive, process, review, and handle">
 
-1. Staff set up client contacts, projects, and matching tags.
-2. An IMAP worker imports email, groups replies, and suggests a project and folder.
-3. Staff confirm the destination, change it, or skip the conversation.
-4. Approved messages become PDF memos filed with their attachments. Live updates show progress, and activity logs record review actions.
+**Workflow** · An IMAP worker imports email, groups replies, and extracts attachments. Staff can review processed messages and decide how to handle each one.
 
-**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker · [Project illustration](./assets/project-correspondence.jpg)
+**Local deployment** · Runs with Docker Compose and keeps attachments in folders on the host machine.
+
+**Hybrid deployment option** · A VPS could handle remote access and background processing while a local sync agent copies selected files to a workstation. The agent could retry transfers after a connection drops.
+
+**Stack** · Next.js, Express, Prisma, MySQL, IMAP, WebSockets, Docker
 
 </details>
+
+### WhatsApp SaaS
+
+<img src="./assets/whatsapp-saas.svg" width="960" alt="600+ WhatsApp messages in 22 days">
+
+Multi-tenant WhatsApp messaging with connected account management, scheduled campaigns, and message activity logs.
+
+**Stack** · Go, React, PHP, MySQL
 
 ## Selected projects
 
@@ -81,7 +90,7 @@
 
 | Domain | Work |
 | --- | --- |
-| **Business operations** | Project correspondence workspace, multi-tenant catering platform, financial CRM, and messaging SaaS |
+| **Business operations** | Project correspondence workspace, [WhatsApp SaaS](#whatsapp-saas), multi-tenant catering platform, and financial CRM |
 | **ERP and accounting** | Construction ERP, accounting platform, and studio equipment booking |
 | **Education** | Learning platform, academy portal, dance studio administration, and school website |
 | **Commerce and web** | Confectionery storefront, pharmacy storefront, herbal products storefront, product catalogue, and portfolio |
