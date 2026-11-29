@@ -3,11 +3,11 @@
   <p><strong>Full Stack Web Developer at Masys Tech Solutions</strong> · Mumbai, India</p>
   <p>Production SaaS, ERP, and e-commerce systems.</p>
 
-  <a href="https://www.linkedin.com/in/mohit-lalwani-6a588b28b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:lalwanimohit858@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Mohit"></a>
-  <a href="https://github.com/mohit131415?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Public repositories"></a>
-
-  <br><br>
+  <p>
+    <a href="https://www.linkedin.com/in/mohit-lalwani-6a588b28b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:lalwanimohit858@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Mohit"></a>
+    <a href="https://github.com/mohit131415?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Public repositories"></a>
+  </p>
 
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-desk-poster.jpg">
